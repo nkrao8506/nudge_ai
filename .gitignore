@@ -1,0 +1,13 @@
+#all datasets are excluded from git tracking
+*.csv
+*.json
+*.xlsx
+*online_retail_[Ii][Ii].zip
+
+# project reports used for presentations
+*.docx
+
+#venv
+*.venv/
+
+*.env
